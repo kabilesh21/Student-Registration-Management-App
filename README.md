@@ -7,7 +7,7 @@ A full-stack **Student Registration & Management System** built with **React.js*
 
 ---
 
-Live Website - student-registration-management-app.vercel.app/
+Live Website - student-registration-management-app.vercel.app
 
 ## Key Features
 
