@@ -7,6 +7,8 @@ A full-stack **Student Registration & Management System** built with **React.js*
 
 ---
 
+Live Website - https://student-registration-management-app.vercel.app/
+
 ## Key Features
 
 - **Overview Analytics**: Live enrollment KPIs, department distribution bars, and honor roll leaders.
